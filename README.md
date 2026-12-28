@@ -7,6 +7,8 @@ Static website for A Yogic Life (Berg am Laim, Munich). Plain HTML and CSS, no b
 |---|---|
 | `index.html` | English (main) |
 | `de/index.html` | German |
+| `nataraja/` · `de/nataraja/` | Nataraja Workshop (EN / DE): dates and prices are in the page |
+| `mentor-de-resiliencia/` | Online programme in Spanish (noindex, not linked yet) |
 | `impressum/` · `datenschutz/` | Legal pages (German) |
 | `img/` | Photos (WebP + JPG, already colour-graded) |
 | `fonts/` | Self-hosted fonts (Marcellus, Figtree, SIL OFL) |
